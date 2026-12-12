@@ -1,5 +1,7 @@
 # Dayn — دين
 
+![dayn-ledger screenshot](screenshot.png)
+
 A small ledger for money between people that keeps track of who owes whom, per person and in total.
 
 - **Tech:** Flutter, Dart
